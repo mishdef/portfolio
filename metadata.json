@@ -1,0 +1,6 @@
+{
+  "name": "Archive Dossier Portfolio",
+  "description": "Interactive art director portfolio featuring a physics-driven lanyard badge and tactile dossier folder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
